@@ -1,0 +1,5 @@
+sceneSetups:
+- path: Assets/Quirky Series Ultimate/Quirky Series Vol.1/Farm Vol.1/Demo/Demo_Sheep.unity
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0
